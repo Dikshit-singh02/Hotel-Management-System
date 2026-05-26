@@ -1,12 +1,86 @@
 # Hotel Management System
-The project, Hotel Management System is a desktop-based application that allows the hotel manager to handle all hotel activities online. Interactive GUI and the ability to manage various rooms, employees, drivers and customers make this system very flexible and convenient. The hotel manager is a very busy person and does not have the time to sit and manage the entire activities manually on paper. This application gives him the power and flexibility to manage the entire system from a single online system. Hotel management project provides room booking, staff management and other necessary hotel management features. The system allows the manager to post available rooms in the system.
 
+A desktop-based Hotel Management System developed using **Core Java, Java Swing, JDBC, and MySQL** to simplify hotel operations such as customer management, room booking, employee management, and check-in/check-out processes.
 
-• Add a new Room \
-• Add an Employee \
-• Add a new Customer \
-• Check room status \
-• Check all employees’ details \
-• Check all Customers’ details \
-• Update room status \
-• Update check status etc.
+## Features
+
+* Customer Registration
+* Room Booking Management
+* Customer Information Management
+* Employee Management
+* Check-In / Check-Out System
+* Search Room Functionality
+* Driver Information Management
+* Reception Dashboard
+* MySQL Database Integration
+
+## Tech Stack
+
+* **Programming Language:** Core Java
+* **GUI Framework:** Java Swing
+* **Database:** MySQL
+* **Database Connectivity:** JDBC
+* **IDE:** NetBeans
+
+## Project Structure
+
+```text
+HotelManagementSystem
+│── src/
+│── build/
+│── nbproject/
+│── test/
+│── README.md
+│── manifest.mf
+```
+
+## Installation and Setup
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Dikshit-singh02/Hotel-Management-System.git
+```
+
+### Open Project
+
+1. Open NetBeans IDE
+2. Click File → Open Project
+3. Select the HotelManagementSystem folder
+
+### Database Setup
+
+1. Install MySQL
+2. Create database and tables
+3. Update database credentials in `conn.java`
+
+Example:
+
+```java
+Connection c = DriverManager.getConnection(
+"jdbc:mysql://localhost:3306/hotelmanagement",
+"root",
+"password");
+```
+
+## Run Project
+
+* Build and run the project using NetBeans
+* Start with Login page
+* Navigate through hotel modules
+
+## Learning Outcomes
+
+* Applied Object-Oriented Programming concepts
+* Implemented Event Handling in Java Swing
+* Integrated MySQL using JDBC
+* Developed CRUD operations
+* Improved problem-solving and Java development skills
+
+## Author
+
+Dikshit Singh
+
+LinkedIn: https://linkedin.com/in/dikshitsingh99
+
+GitHub: https://github.com/Dikshit-singh02
